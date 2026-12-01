@@ -1,4 +1,12 @@
 {
+  "name": "solana-token",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "spl": "tsx spl.ts",
+    "token2022": "tsx token2022.ts",
+    "typecheck": "tsc --noEmit"
+  },
   "dependencies": {
     "@solana/spl-token": "^0.4.15",
     "@solana/web3.js": "^1.99.0"
